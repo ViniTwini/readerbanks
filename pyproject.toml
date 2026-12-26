@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "bank-transactions-analysis"
+version = "1.0.0"
+description = "Курсовая работа: приложение для анализа банковских транзакций"
+authors = ["Student"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pandas = ">=2.0"
+xlrd = ">=2.0"
+openpyxl = ">=3.1"
+requests = ">=2.31"
+
+[tool.poetry.group.dev.dependencies]
+pytest = ">=8.0"
+pytest-cov = ">=5.0"
+flake8 = ">=7.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
